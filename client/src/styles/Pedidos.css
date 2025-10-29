@@ -1,0 +1,150 @@
+/* ============================
+   ESTILO GENERAL
+============================ */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #0c122a 0%, #10163c 100%);
+  color: #f1f4ff;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* ============================
+   CONTENEDOR PRINCIPAL
+============================ */
+.pedidos-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: rgba(15, 22, 47, 0.85);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+/* ============================
+   TITULOS
+============================ */
+.pedidos-page h2 {
+  text-align: center;
+  color: #c9d6ff;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #1e2b5a;
+  padding-bottom: 0.5rem;
+}
+
+.pedidos-page h3 {
+  color: #dbe3ff;
+  margin-top: 2rem;
+  border-left: 4px solid #2e478b;
+  padding-left: 0.5rem;
+}
+
+/* ============================
+   FORMULARIO
+============================ */
+.pedido-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  background: rgba(20, 30, 60, 0.7);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.pedido-form label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #c5ceff;
+}
+
+.pedido-form select,
+.pedido-form input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #2f3e7e;
+  background-color: #141b3a;
+  color: #f0f3ff;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.pedido-form select:focus,
+.pedido-form input:focus {
+  outline: none;
+  border-color: #5b7bff;
+  box-shadow: 0 0 5px rgba(91, 123, 255, 0.6);
+}
+
+/* Botón principal */
+.pedido-form button {
+  background: linear-gradient(90deg, #2e478b 0%, #4568dc 100%);
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  margin-top: 5px;
+}
+
+.pedido-form button:hover {
+  background: linear-gradient(90deg, #5a7cff 0%, #6284ff 100%);
+  transform: scale(1.02);
+}
+
+/* ============================
+   TABLA DE PEDIDOS
+============================ */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background-color: rgba(15, 22, 50, 0.8);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background-color: #1e2b5a;
+  color: #e0e5ff;
+  text-align: left;
+  padding: 12px 10px;
+  font-size: 0.9rem;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #2b3575;
+  font-size: 0.9rem;
+}
+
+tr:hover {
+  background-color: rgba(45, 60, 100, 0.5);
+}
+
+/* ============================
+   RESPONSIVE
+============================ */
+@media (max-width: 700px) {
+  .pedidos-page {
+    padding: 1rem;
+  }
+
+  .pedido-form {
+    padding: 1rem;
+  }
+
+  table,
+  th,
+  td {
+    font-size: 0.85rem;
+  }
+}
+

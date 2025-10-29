@@ -1,0 +1,71 @@
+body {
+  background-color: #0C122A;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.login-container {
+  background-color: #0C122A;
+  width: 340px;
+  margin: 120px auto;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+  text-align: center;
+  border: 1px solid #26305E;
+}
+
+
+.login-container h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.login-container label {
+  display: block;
+  margin-top: 25px;
+  color: white;
+}
+
+.login-container select,
+.login-container input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #26305E;
+  border-radius: 6px;
+  background-color: #0C122A;
+  color: white;
+}
+
+.login-container button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 10px;
+  background-color: #3D81FF;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #256ae9;
+}
+
+.login-container p {
+  margin-top: -6px;
+  color: #BBCCFF;
+  font-size: 10px;
+}
+
+
+.clock p {
+  color: #BBCCFF;
+  font-size: 12px;
+  margin-top: 20px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
